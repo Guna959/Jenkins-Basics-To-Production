@@ -4,7 +4,7 @@ app = Flask(__name__)
 @app.get("/")
 def hello():
     return jsonify(
-        message="✨ Welcome to Cloud with VarJosh ✨",
+        message="✨ Welcome to Guna pammi Jenkins ✨",
         tip="Built with Flask, shipped by Jenkins, running in Docker."
     )
 
